@@ -1,12 +1,15 @@
-- $$\text{Ising model} = \sum S_z S_z$$
+The Ising and Heisenberg models are:
 
-- $$\text{Heisenberg model} = \sum \vec{S}\cdot\vec{S} = \sum S_x S_x + S_y S_y + S_z S_z$$
+$$\begin{align}
+\text{Ising model} &= \sum S_z S_z \cr
+\text{Heisenberg model} &= \sum \vec{S}\cdot\vec{S} = \sum S_x S_x + S_y S_y + S_z S_z
+\end{align}$$
 
-- Gaudin model is a general class of Hamiltonians with spins interacting with each other / harmonic modes
+The Gaudin model is a general class of Hamiltonians with spins interacting with each other / harmonic modes
 Often treated as synonymous with "Heisenberg" Central spin model
 
-$$\begin{align*}
+$$\begin{align}
 XX &= \alpha(S_x S_x + S_y S_y) = \frac{1}{2} \alpha (S_+ S_- + S_- S_+) \cr
 XXZ &= \alpha(S_x S_x + S_y S_y) + \beta S_z S_z \cr
 XXX &= \alpha(S_x S_x + S_y S_y + S_z S_z)
-\end{align*}$$
+\end{align}$$

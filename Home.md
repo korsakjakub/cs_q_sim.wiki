@@ -1,4 +1,4 @@
-# Welcome to the cs_q_sim wiki!
+# Welcome to the Central spin quantum simulator wiki!
 
 This is the repository for my master's thesis conducted under supervision of Dr. Jacek Dobrzyniecki and Prof. Michał Tomza.    
 

@@ -1,3 +1,9 @@
+# 16.01.2023
+
+# 09.01.2023
+- time evolution simulation still not finished
+- now instead of h = 1, we take \hbar = 1
+
 # 19.12.2022
 - expected value of central spin with respect to time (and bath spins as well)
 - evolution of entanglement between certain pairs of bath spins (entropy)
@@ -8,7 +14,7 @@
 
 Eigenstates of the _XX_ model can be classified as bright and dark.
 - Dark eigenstates: $\\{\ket{\mathcal{D}}\\} \sim \ket{\Uparrow} \otimes \sum_\text{bath} \ket{\ldots}$
-- Bright eigenstates: $\\{\ket{\mathcal{B}}\\} \sim \ket{\Uparrow} \otimes \ldots + \ket{\Downarrow} \otimes \ldots$ 
+- Bright eigenstates: $\\{\ket{\mathcal{B}}\\} \sim \ket{\Uparrow} \otimes \ldots + \ket{\Downarrow} \otimes \ldots$
 
 ## prediction: Central spin z
 $$\left\langle T_z(t) \right\rangle = \frac{1}{2} \sum_{\\{\mathcal{D}\\}} \Vert \bra{\psi(t=0)}\ket{\mathcal{D}}\Vert^2$$

@@ -1,4 +1,10 @@
 # 16.01.2023
+- debugging of time evolution simulation
+  - check (and fix) the calculation of inner products - the basis changes!
+  $$ \langle E_i | \psi(t=0) \rangle \equiv \sum_j \langle E_i | f_j \rangle\langle f_j | \psi(t=0) \rangle, $$
+  if $\{\ket{E_i}\}$ is the eigenbasis, and $\{\ket{f_j}\}$ is the computational basis (unsymmetrized Foch basis)
+  - don't use the simpler $(B^0 - B)$ formula in the magnetic Hamiltonian term. It only works in a specific setup. Instead use:
+  $$ \hat{H}_\text{magnetic} = B^{(0)} \hat{S}_z^{(0)} + \sum_{j=1} B \hat{S}_z^{(j)} $$
 
 # 09.01.2023
 - time evolution simulation still not finished

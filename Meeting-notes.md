@@ -1,12 +1,17 @@
 # 23.01.2023
 - angle $\beta$
+
 $$ \cos^2\theta_j := \cos^2 \left(\frac{2\pi(j-1)}{N_b}\right) \sin^2\beta$$
+
 - $r_0 \approx 1.5 \mathrm{\mu m}$
 - indices are set-up s. t. slot No. 1 stays in the XZ plane
 - positions of bath states are given by:
-  * $$ X_j = r_0 \cos \left( \frac{2\pi(j-1)}{N_b}\right)\cos\beta$$
-  * $$ Y_j = -r_0 \sin \left( \frac{2\pi(j-1)}{N_b}\right)$$
-  * $$ Z_j = r_0 \cos \left( \frac{2\pi(j-1)}{N_b}\right)\sin\beta$$
+
+$$ X_j = r_0 \cos \left( \frac{2\pi(j-1)}{N_b}\right)\cos\beta $$
+
+$$ Y_j = -r_0 \sin \left( \frac{2\pi(j-1)}{N_b}\right) $$
+
+$$ Z_j = r_0 \cos \left( \frac{2\pi(j-1)}{N_b}\right)\sin\beta $$
 
 # 16.01.2023
 - debugging of time evolution simulation

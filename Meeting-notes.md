@@ -1,3 +1,12 @@
+# 27.02.2023
+
+Our programs produce slightly differing results:
+
+![](https://raw.githubusercontent.com/korsakjakub/cs_q_sim/7e28124830c363a7e14309caf3932b4a8aa47f75/jd_jk_comparison_27022023.png)
+
+- It appears, that Gonum sometimes produces non-orthonormal eigenbases (there is a non-vanishing inner product between eigenvectors of degenerate energies)
+- Proposed solution: group eigenvectors for each energy, and perform GS orthogonalization on each tuple.
+
 # 23.01.2023
 - angle $\beta$
 

@@ -1,3 +1,13 @@
+# 06.03.2023 (!)
+The results aligned.
+Key takeaways:
+
+- never create dictionaries with floats as keys
+- when working with floats test for precision
+
+![image](https://user-images.githubusercontent.com/24191597/223285242-d0afd0f6-c0d6-4944-b524-a0a6ec864440.png)
+
+
 # 27.02.2023
 
 Our programs produce slightly differing results:

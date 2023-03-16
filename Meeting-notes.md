@@ -1,3 +1,11 @@
+# 15.03.2023
+- Geometries to investigate:
+  - Platonian solids
+- Plot "force" coefficients as a function of angles
+- For different geometries compare (ex.) decoherence - maybe the relation with "amplitude" of forces is different?
+- Compare dynamics for XX vs. XXX for the same ranges of parameters. Are the dynamics similar? If not, maybe let's find such parameters which give similar results.
+- For different geometries (and different distances between molecules) find out the effect of toggling the Zeeman term on evolution of central spin
+
 # 06.03.2023 (!)
 The results aligned.
 Key takeaways:

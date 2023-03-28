@@ -1,3 +1,10 @@
+# 22.03.2023
+- Cube - done
+- The rest of platonic solids
+- Uniform distribution on a sphere
+- Find differences in dynamics for: exact and random distribution
+- The indexing problem for 3-d shapes -> should we order them somehow?
+
 # 15.03.2023
 - Geometries to investigate:
   - Platonian solids

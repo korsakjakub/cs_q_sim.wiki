@@ -1,3 +1,13 @@
+# 29.03.2023
+- Add parameter to configuration - total spin up number (int/NaN). Limit the size of eigenbasis
+- Manually provide interaction strength - ex. gaussian with parameters (mu, sigma)
+- Find geometries for a specified list of interaction coefficients
+- Dynamics: Find differences in dynamics for: exact and random distribution
+- Random distribution: purely random, or with errors from exact positions (angles - vars)
+- Force => interaction strength
+- (*) Total spin number - list, and then initial ket - list
+
+
 # 22.03.2023
 - Cube - done
 - The rest of platonic solids

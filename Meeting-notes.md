@@ -1,3 +1,10 @@
+# 12.04.2023
+- > Find geometries for a specified list of interaction coefficients
+  - Ex. all particles in the same plane but with different distances from central atom
+  - Add constraint: minimal distance between molecules ~1\mu m, maybe optimize over angles if they cannot lie in the same plane
+- Generate results for things we already have implemented for various values of tilt angle
+- Spend some time in Overleaf
+
 # 29.03.2023
 - Add parameter to configuration - total spin up number (int/NaN). Limit the size of eigenbasis
 - Manually provide interaction strength - ex. gaussian with parameters (mu, sigma)

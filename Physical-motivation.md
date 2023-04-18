@@ -25,7 +25,7 @@ $$H_B = B^{(0)} S_Z^{(0)} + B \sum_{j = 1}^{N_b} S_Z^{(j)} = (B^{(0)} - B)S_Z^{(
 
 ## Dependence of $C_j$ force on angle
 
-$$ C_j = \frac{\mu_{\text{mol}} \mu_{\text{atom}}}{4 \pi \varepsilon_0 |\mathbf{R}_j|^3} \cdot \frac{1 - 3 \cos^2 \theta_j}{2}$$
+$$ C_j = \frac{\mu_{\text{mol}} \mu_{\text{atom}}}{4 \pi \varepsilon_0 R_j^3} \cdot \frac{1 - 3 \cos^2 \theta_j}{2}$$
 
 Here $\theta_j$ is an angle between $\mathbf{R}_j$ and $Z$ axis can be obtained with
 

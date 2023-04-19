@@ -1,3 +1,9 @@
+# 19.04.2023
+- Explore spring layout algorithms to distribute secondary molecule spins
+- Work on thesis in overleaf more
+- Add tests to new methods
+- Everything below as well
+
 # 12.04.2023
 - > Find geometries for a specified list of interaction coefficients
   - Ex. all particles in the same plane but with different distances from central atom

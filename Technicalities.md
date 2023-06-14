@@ -7,7 +7,17 @@
 - The program will parse them one by one and overwrite any overlapping values
 - This way we can have a single general config with the bare minimum, and complete it with some more specific configurations
 
-# notes on anticipated Go's speed:
+# Using total spin conserving property of $H_{XX}$ to drastically reduce dimensionality
+- $H_{XX}$ does not change total spin value of the system
+- $\implies$ we can restrict the basis of calculations to only vectors with a specific # of spins up $u$
+- For $N$ body system this makes the reduction
+
+$$ 2^N \longrightarrow \mathrm{binom}(N, u)$$
+
+For example $2^{13} = 8192$ and $\mathrm{binom}(13, 7) = 1716$.
+
+
+# Anticipated Go's speed:
 - [spzala19/Multiprocessing-with-golang](https://github.com/spzala19/Multiprocessing-with-golang)
 - [comparison for web-like tasks](https://djangostars.com/blog/my-story-with-golang/)
 - [general overview](https://www.stxnext.com/blog/go-go-python-rangers-comparing-python-and-golang/)
